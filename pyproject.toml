@@ -1,0 +1,18 @@
+[project]
+name = "olist-delivery-risk-ai"
+version = "1.0.0"
+description = "Prediksi risiko keterlambatan pengiriman Olist dengan MLP, XGBoost, SHAP, dan Streamlit."
+requires-python = ">=3.11,<3.13"
+dependencies = [
+    "numpy>=1.26,<3",
+    "pandas>=2.1,<3",
+    "scikit-learn>=1.7,<2",
+    "xgboost>=2.0,<4",
+    "shap>=0.46,<1",
+    "matplotlib>=3.8,<4",
+    "joblib>=1.3,<2",
+    "streamlit>=1.38,<2",
+]
+
+[tool.pdm]
+distribution = false
